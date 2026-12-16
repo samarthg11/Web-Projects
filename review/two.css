@@ -1,0 +1,97 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  text-align: center;
+}
+
+.img-container img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+}
+
+.title {
+  font-size: 25px;
+  text-transform: capitalize;
+  color: blue;
+}
+
+.underline {
+  width: 100px;
+  height: 4px;
+  background-color: red;
+  margin: 15px auto 0;
+  border-radius: 10px;
+}
+
+.review {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 450px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+}
+
+#author,
+#job {
+  font-size: 25px;
+  text-transform: capitalize;
+}
+
+#job {
+  color: rgb(15, 147, 200);
+  font-weight: 900;
+}
+
+#info {
+  font-size: 19px;
+  color: rgb(55, 46, 46);
+}
+
+.btn-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.btn-container button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+i {
+  font-size: 25px;
+  color: rgb(1, 126, 175);
+}
+
+.random-btn {
+  align-self: center;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: red;
+  color: #fff;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.random-btn:hover {
+  color: #000;
+  background-color: #fff;
+}

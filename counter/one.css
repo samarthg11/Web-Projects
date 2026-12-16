@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.wrap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100dvh;
+  text-align: center;
+  gap: 50px;
+}
+
+h1 {
+  font-size: 45px;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: 45px;
+}
+
+.btn-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: unset;
+  border: 2px solid rebeccapurple;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: aqua;
+}
