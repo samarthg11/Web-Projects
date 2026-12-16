@@ -28,7 +28,7 @@ const deadline = document.querySelector(".deadline");
 const items = document.querySelectorAll(".deadline-format h4");
 console.log(items);
 
-let futureDate = new Date(2026, 11, 16, 10, 38, 0);
+let futureDate = new Date(2026, 11, 16, 10, 41, 0);
 console.log(futureDate);
 
 const year = futureDate.getFullYear();
